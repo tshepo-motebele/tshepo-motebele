@@ -2,7 +2,7 @@
 
 # 👋 Hello, I'm Tshepo Motebele
 
-### Full-Stack Developer 🚀 | AI Enthusiast 🧠 | Problem Solver 💡
+### Full-Stack Developer 🚀|Backend Developer 🖥| AI Enthusiast 🧠 | Problem Solver 💡
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tshepo+Motebele&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Advanced+IT+Graduate+%7C+.NET+%26+Flutter+Specialist&descAlignY=55&descAlign=50" />
 
@@ -16,9 +16,7 @@
 
 ## 🌟 **About Me**
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" align="right" alt="Coding Animation">
-</p>
+
 
 ```yaml
 🎓 Education: Advanced Diploma in IT (Graduated 2025)
@@ -29,6 +27,9 @@
 🗣️ Languages: English, Sesotho
 🏆 Achievements: Student Assistant for Internet Programming & Software Development
 ```
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding Animation">
+</p>
 
 > "Transforming complex problems into elegant solutions with cutting-edge technology. Passionate about building intelligent applications that make a real difference in people's lives."
 
