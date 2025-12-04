@@ -1,19 +1,15 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=5D3FD3&center=true&vCenter=true&width=600&height=80&lines=👋+Hello%2C+I'm+Tshepo;Full-Stack+Developer+🚀;AI+Enthusiast+🧠;Problem+Solver+💡;Continuous+Learner+📚" alt="Typing Animation" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tshepo+Motebele&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Advanced+IT+Graduate+%7C+.NET+%26+Flutter+Specialist&descAlignY=55&descAlign=50" />
-</p>
-
 <div align="center">
-  
-  <img src="https://github-profile-trophy.vercel.app/?username=tshepo-motebele&theme=radical&column=4&margin-w=15&margin-h=15&no-frame=false&row=2" alt="GitHub Trophies" />
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=tshepo-motebele&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
-  
-  <img src="https://img.shields.io/github/followers/tshepo-motebele?label=Followers&style=for-the-badge&color=5D3FD3&labelColor=1a1a2e" alt="GitHub Followers" />
-  
+
+# 👋 Hello, I'm Tshepo Motebele
+
+### Full-Stack Developer 🚀 | AI Enthusiast 🧠 | Problem Solver 💡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tshepo+Motebele&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Advanced+IT+Graduate+%7C+.NET+%26+Flutter+Specialist&descAlignY=55&descAlign=50" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=tshepo-motebele&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub Followers](https://img.shields.io/github/followers/tshepo-motebele?label=Followers&style=for-the-badge&color=5D3FD3&labelColor=1a1a2e)
+![GitHub Stars](https://img.shields.io/github/stars/tshepo-motebele?label=Stars&style=for-the-badge&color=5D3FD3&labelColor=1a1a2e)
+
 </div>
 
 ---
@@ -147,7 +143,7 @@ Developed an online clothing store targeting students, with a focus on simplicit
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/tshepo-motebele" target="_blank">
+  <a href="www.linkedin.com/in/mr-tshepo-motebele-11302023a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn"/>
   </a>
   <a href="mailto:tshepomotebele708@gmail.com">
@@ -158,6 +154,12 @@ Developed an online clothing store targeting students, with a focus on simplicit
     <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
   </a>
 </p>
+
+<div align="center">
+
+
+
+</div>
 
 ---
 
@@ -176,10 +178,10 @@ Developed an online clothing store targeting students, with a focus on simplicit
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&fontSize=20&fontAlignY=65&animation=fadeIn&reversal=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=5D3FD3&center=true&vCenter=true&width=600&height=30&lines=Thanks+for+visiting!+✌️;Let's+build+something+amazing+together!+🚀" alt="Goodbye Animation" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+
+### Thanks for visiting! ✌️ Let's build something amazing together! 🚀
+
+</div>
